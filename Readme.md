@@ -45,10 +45,23 @@ project/
 Clone this repo and install dependencies:
 
 ```bash
+git clone https://github.com/HasanRakib587/wbs-starter.git .
+```
+
+## Or
+
+```bash
+git clone --depth 1 https://github.com/HasanRakib587/wbs-starter.git .
+rm -rf .git
+```
+
+## Then
+
+```bash
 npm install
 ```
 
-🛠️ Development
+# 🛠️ Development
 
 Run the local development server:
 
@@ -60,7 +73,7 @@ npm run start
 - Live reload enabled
 - Source maps included
 
-🏗️ Production Build
+# 🏗️ Production Build
 
 Generate an optimized build:
 
@@ -73,7 +86,7 @@ npm run build
 - Copies images/videos to dist/
 - Cleans old builds
 
-📄 Adding More HTML Pages
+# 📄 Adding More HTML Pages
 
 1. Add a new HTML file in src/ (e.g., contact.html).
 
@@ -97,7 +110,7 @@ dist/
  └── contact.html
 ```
 
-🖼️ Images & Videos
+# 🖼️ Images & Videos
 
 - Place images inside src/images/
 - Place videos inside src/videos/
@@ -108,7 +121,7 @@ dist/
 <video src="./videos/demo.mp4" controls></video>
 ```
 
-⚙️ Available Scripts
+# ⚙️ Available Scripts
 
 | Command         | Description                         |
 | --------------- | ----------------------------------- |
